@@ -31,8 +31,6 @@ const authenticate = async (req, res, next) => {
 
     next();
   } catch (error) {
-    console.log("decoded____________________", error);
-
     next(error);
   }
 };
